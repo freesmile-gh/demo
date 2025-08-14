@@ -1,2 +1,2 @@
 # demo
-just an example
+Hello, world! This is just an example
